@@ -133,9 +133,9 @@ np.random.seed(39)
 
  
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4732_k97.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4732_k97_loto_2988.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4732_k97_loto_plus_1744.csv"),
+    Path("/data/loto7_4732_k97.csv"),
+    Path("/data/loto7_4732_k97_loto_2988.csv"),
+    Path("/data/loto7_4732_k97_loto_plus_1744.csv"),
 )
 
 
@@ -1080,17 +1080,17 @@ Lokalna simulacija bez slučajnog uzorkovanja
 loto7_4732_k97.csv
 Validacija: pogodaka 1.235/7 | NLL 18.2374 | 7/7 0/710
 Test: pogodaka 1.285/7 | NLL 18.1782 | 7/7 0/710
-NEXT: 02 07 10 14 16 19 24
+NEXT: 02 x 10 y 16 z 24
 
 loto7_4732_k97_loto_2988.csv
 Validacija: pogodaka 1.315/7 | NLL 18.2041 | 7/7 0/448
 Test: pogodaka 1.301/7 | NLL 18.1919 | 7/7 0/449
-NEXT: 08 11 27 28 30 33 36
+NEXT: 08 x 27 y 30 z 36
 
 loto7_4732_k97_loto_plus_1744.csv
 Validacija: pogodaka 1.203/7 | NLL 18.3382 | 7/7 0/261
 Test: pogodaka 1.229/7 | NLL 18.2450 | 7/7 0/262
-NEXT: 02 12 24 31 33 35 36
+NEXT: 02 x 24 y 33 z 36
 """
 
 
